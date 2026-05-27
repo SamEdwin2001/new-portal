@@ -1,0 +1,38 @@
+ 
+.sucess{
+
+    color :#01c2a8 !important;
+}
+
+ 
+ body table a {
+    color: #000 !important;
+    font-weight: 400;
+}
+
+.menu-item a span:hover{
+    
+      color: #000 !important;
+}
+.menu-link{
+    color: #000 !important;
+}
+
+.app-menu .menu-item .menu-link.show, .app-menu .menu-item .menu-link:focus, .app-menu .menu-item .menu-link:hover, .app-menu .menu-item .menu-link[aria-expanded=true]{
+    color: #000 !important;
+}
+/*tr .permission-td {*/
+ 
+/*    height: 150px !important;*/
+
+/*    overflow-y: auto !important;     */
+/*}*/
+
+ table tr td a:hover{
+    
+    color:blue !important;
+    
+}
+
+
+

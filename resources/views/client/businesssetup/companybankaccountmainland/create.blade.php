@@ -1,0 +1,55 @@
+@include('layouts.header')
+
+            <div class="px-3">
+                <!-- Start Content-->
+                <div class="container-fluid">
+                    <!-- start page title -->
+                    <div class="py-3 py-lg-4">
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <h4 class="mb-3 text-capitalize">Upload {{ str_replace('_', ' ', $doc) }}</h4>
+                                
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="d-none d-lg-block">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+
+                            <form action="{{ route('client.companybankaccountmainland.store') }}" method="POST" enctype="multipart/form-data">
+                                @csrf
+                                <input type="hidden" name="field" value="{{ $doc }}">
+                
+                                <div class="mb-4">
+                                    <label class="form-label fw-semibold">Enter {{ ucwords(str_replace('_', ' ', $doc)) }}</label>
+                                    <input type="text" class="form-control" name="{{ $doc }}" placeholder="Enter text (optional)">
+                                </div>
+                
+                                <div class="mb-4">
+                                    <label class="form-label fw-semibold">Upload Files (PDF/Image/Excel/CSV/Word) — You can select multiple files</label>
+                                    <input type="file" name="{{ $doc }}_files[]" class="form-control" multiple
+                                    accept=".pdf,.jpg,.jpeg,.png,.xls,.xlsx,.csv,.doc,.docx,.txt">
+                                    <small class="text-muted">Hold Ctrl (Windows) or Command (Mac) to select multiple files.</small>
+                                </div>
+                                
+                                @if ($errors->any())
+                                    <div class="alert alert-danger mt-2">
+                                        <ul>
+                                            @foreach ($errors->all() as $error)
+                                                <li>{{ $error }}</li>
+                                            @endforeach
+                                        </ul>
+                                    </div>
+                                @endif
+                                <button type="submit" class="submit-btn">Submit</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div><!-- end row-->
+        </div><!-- container -->
+    </div><!-- content -->
+
+@include('layouts.footer')

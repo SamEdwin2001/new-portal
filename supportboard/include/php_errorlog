@@ -1,0 +1,52 @@
+[24-Feb-2026 11:28:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ') AND id NOT IN (SELECT user_id FROM sb_conversations)' at line 1 in /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/functions.php:147
+Stack trace:
+#0 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/functions.php(147): mysqli->query('SELECT id FROM ...')
+#1 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/messages.php(923): sb_db_get('SELECT id FROM ...', false)
+#2 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/ajax.php(455): sb_direct_message(Array, 'hi')
+#3 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/ajax.php(42): sb_ajax_execute()
+#4 {main}
+  thrown in /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/functions.php on line 147
+[26-Feb-2026 08:47:18 UTC] PHP Fatal error:  Uncaught Error: mysqli object is not fully initialized in /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/functions.php:269
+Stack trace:
+#0 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/functions.php(269): mysqli->set_charset('utf8mb4')
+#1 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/functions.php(138): sb_db_init_settings()
+#2 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/functions.php(200): sb_db_connect()
+#3 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/users.php(706): sb_db_escape('last_activity')
+#4 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/users.php(1362): sb_update_user_value('1', 'last_activity', '2026-02-26 08:4...')
+#5 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/ajax.php(195): sb_update_users_last_activity('1', '-1', false)
+#6 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/ajax.php(42): sb_ajax_execute()
+#7 {main}
+  thrown in /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/functions.php on line 269
+[26-Feb-2026 08:47:30 UTC] PHP Fatal error:  Uncaught Error: mysqli object is not fully initialized in /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/functions.php:269
+Stack trace:
+#0 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/functions.php(269): mysqli->set_charset('utf8mb4')
+#1 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/functions.php(138): sb_db_init_settings()
+#2 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/functions.php(200): sb_db_connect()
+#3 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/users.php(706): sb_db_escape('last_activity')
+#4 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/users.php(1362): sb_update_user_value('1', 'last_activity', '2026-02-26 08:4...')
+#5 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/ajax.php(195): sb_update_users_last_activity('1', '-1', false)
+#6 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/ajax.php(42): sb_ajax_execute()
+#7 {main}
+  thrown in /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/functions.php on line 269
+[26-Feb-2026 08:48:18 UTC] PHP Fatal error:  Uncaught Error: mysqli object is not fully initialized in /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/functions.php:269
+Stack trace:
+#0 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/functions.php(269): mysqli->set_charset('utf8mb4')
+#1 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/functions.php(138): sb_db_init_settings()
+#2 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/functions.php(200): sb_db_connect()
+#3 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/users.php(706): sb_db_escape('last_activity')
+#4 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/users.php(1362): sb_update_user_value('1', 'last_activity', '2026-02-26 08:4...')
+#5 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/ajax.php(195): sb_update_users_last_activity('1', '-1', false)
+#6 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/ajax.php(42): sb_ajax_execute()
+#7 {main}
+  thrown in /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/functions.php on line 269
+[26-Feb-2026 08:48:30 UTC] PHP Fatal error:  Uncaught Error: mysqli object is not fully initialized in /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/functions.php:269
+Stack trace:
+#0 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/functions.php(269): mysqli->set_charset('utf8mb4')
+#1 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/functions.php(138): sb_db_init_settings()
+#2 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/functions.php(200): sb_db_connect()
+#3 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/users.php(706): sb_db_escape('last_activity')
+#4 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/users.php(1362): sb_update_user_value('1', 'last_activity', '2026-02-26 08:4...')
+#5 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/ajax.php(195): sb_update_users_last_activity('1', '-1', false)
+#6 /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/ajax.php(42): sb_ajax_execute()
+#7 {main}
+  thrown in /home/customer/www/thevatconsultant.com/public_html/newportal/supportboard/include/functions.php on line 269
