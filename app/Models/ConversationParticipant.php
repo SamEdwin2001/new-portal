@@ -7,7 +7,11 @@ use Illuminate\Database\Eloquent\Relations\MorphTo;
 
 class ConversationParticipant extends Model
 {
-    protected $fillable = ['conversation_id','participant_type','participant_id'];
+    protected $fillable = ['conversation_id','participant_type','participant_id','last_read_at'];
+
+    protected $casts = [
+        'last_read_at' => 'datetime',
+    ];
 
     public function conversation()
     {

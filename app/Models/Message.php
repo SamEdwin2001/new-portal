@@ -7,8 +7,8 @@ use Illuminate\Database\Eloquent\Relations\MorphTo;
 
 class Message extends Model
 {
-    protected $fillable = ['conversation_id','sender_type','sender_id','body','read_at'];
-    
+    protected $fillable = ['conversation_id','sender_type','sender_id','body','kind','attachment_id','delivered_at','read_at'];
+
     protected $casts = [
         'delivered_at' => 'datetime',
         'read_at'      => 'datetime',
@@ -22,5 +22,10 @@ class Message extends Model
     public function sender(): MorphTo
     {
         return $this->morphTo();
+    }
+
+    public function attachment()
+    {
+        return $this->belongsTo(Attachment::class);
     }
 }
